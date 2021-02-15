@@ -31,6 +31,7 @@
   - [Glossary](https://github.com/happy-travel/edo/wiki/Glossary)
   - [Inter Service Protocol Topology](https://github.com/happy-travel/docs/wiki/Workflows-%5C-Inter-Service-Protocol-Topology)
   - [Location Types and How to Handle Them](https://github.com/happy-travel/osaka/wiki/Location-Types-and-How-to-Handle-Them)
+  - [Notification Center](https://github.com/happy-travel/edo/wiki/Notifications-%5C-Notification-Center)
   - Payments
     + [Advance Purchase Rates](https://github.com/happy-travel/edo/wiki/Payments-%5C-Advance-Purchase-Rates)
     + [Card Payments](https://github.com/happy-travel/edo/wiki/Payments-%5C-Card-Payments)
