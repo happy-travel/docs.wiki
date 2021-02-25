@@ -252,11 +252,15 @@ public static int GetValue()
 :x: `(Accommodation accommodation, int id)`\
 :white_check_mark: `(Accommodation Accommodation, int Id)`
 
+
 <a name="behavior"/>
 
 ### 2.3 Behavior
 
-2.3.1 Methods _must not_ affect on variables from an outer scope (except local functions)
+
+### 2.3.1 General Behavior
+
+2.3.1.1 Methods _must not_ affect on variables from an outer scope (except local functions)
 ```csharp
 // bad
 bool value;
@@ -266,6 +270,8 @@ void SomeFunc()
     value = true 
 }
 ```
+
+2.3.1.2 _Always_ leave a comment, when swallow an exception
 
 
 <a name="c-sharp-functional-extensions"/>
