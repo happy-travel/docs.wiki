@@ -252,6 +252,10 @@ public static int GetValue()
 :x: `(Accommodation accommodation, int id)`\
 :white_check_mark: `(Accommodation Accommodation, int Id)`
 
+2.2.16 Name primitive parameters explicitly\
+:x: `DoAction(true);`\
+:white_check_mark: `DoAction(handleExceptions: true);`
+
 
 <a name="behavior"/>
 
