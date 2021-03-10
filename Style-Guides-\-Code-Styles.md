@@ -1,7 +1,7 @@
 # Style Guides
 
 ##### Table of Contents
-* [Service Naming Rules](#service-naming-rules)
+* [Guidelines](#guidelines)
     - [Repository](#repository)
     - [C# Solutions](#c-sharp-solutions)
     - [Git Branches](#git-branches)
@@ -14,9 +14,9 @@
     - [Statements](#statements)
 
 
-<a name="service-naming-rules"/>
+<a name="guidelines"/>
 
-## 1. Service Naming Rules
+## 1. Guidelines
 
 
 <a name="repository"/>
@@ -64,7 +64,7 @@ _Example:_ `HappyTravel.Edo.Api`
 
 <a name="git-branches"/>
 
-## 1.3 Git Branches
+### 1.3 Git Branches
 
 1.3.1 Use following prefixes when name branches
 
@@ -82,7 +82,10 @@ _Example:_ `feature/NIJO-88_ImplementBasicPaymentApi`
 
 <a name="rest-resources"/>
 
-## 1.4 REST Resources
+### 1.4 REST Resources
+
+
+Follow [Microsoft REST API Guidelines](https://github.com/microsoft/api-guidelines) for common scenarios as close as possible.
 
 1.4.1 General naming rules are available by this [link](https://restfulapi.net/resource-naming/)
 
@@ -115,6 +118,9 @@ _Example:_ `feature/NIJO-88_ImplementBasicPaymentApi`
 <a name="c-sharp-code-style-guide"/>
 
 ## 2. C# Code Style Guide
+
+
+Follow [Framework Design Guidelines](https://docs.microsoft.com/en-us/dotnet/standard/design-guidelines/) for common scenarios as close as possible.
 
 
 <a name="class-structure"/>
