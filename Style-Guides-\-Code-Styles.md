@@ -12,6 +12,7 @@
     - [Behavior](#behavior)
         + [C# Functional Extensions](#c-sharp-functional-extensions)
     - [Statements](#statements)
+    - [Enums](#enums)
 
 
 <a name="guidelines"/>
@@ -360,3 +361,23 @@ return x != y
     ? Result.Failure("Variable missmatch")
     : Result.Success();
 ```
+
+
+<a name="enums"/>
+
+### 2.5 Enums
+
+2.5.1 Keep in mind what Enums may deserialize to default values, and assign `0` to a neutral member:\
+```csharp
+public enum Ratings
+{
+    NotRated = 0,
+    OneStar = 1,
+    TwoStars= 2,
+    ...
+}
+```
+
+2.5.2 Pluralize Enum names:\
+:x: `public enum Rating { ... }`\
+:white_check_mark: `public enum Ratings { ... }`
