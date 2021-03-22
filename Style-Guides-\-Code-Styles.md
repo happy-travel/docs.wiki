@@ -120,7 +120,6 @@ Follow [Microsoft REST API Guidelines](https://github.com/microsoft/api-guidelin
 
 ## 2. C# Code Style Guide
 
-
 Follow [Framework Design Guidelines](https://docs.microsoft.com/en-us/dotnet/standard/design-guidelines/) for common scenarios as close as possible.
 
 
@@ -198,10 +197,14 @@ public class Class
 }
 ```
 
+2.1.7 All classes except nested ones _should_ be placed at a separate files
+
 
 <a name="general"/>
 
 ### 2.2 General
+
+> _This paragraph contains general suggestions about code structure._
 
 2.2.1 You _should_ call a returning value as `result`
 
@@ -215,7 +218,7 @@ public class Class
 
 2.2.6 Try to keep a class no more than 250–300 lines 
 
-2.2.7 Use one method per line for fulent-style code
+2.2.7 Use one method per line for fluent-style code
 ```csharp
 // bad
 _context.Entities.Where(_ => true)
@@ -263,6 +266,10 @@ public static int GetValue()
 :x: `DoAction(true);`\
 :white_check_mark: `DoAction(handleExceptions: true);`
 
+2.2.17 Use plural for settings' containers:\
+:x: `SomeOption`, `SomeSetting`\
+:white_check_mark: `SomeOptions`, `SomeSettings`
+
 
 <a name="behavior"/>
 
@@ -270,6 +277,8 @@ public static int GetValue()
 
 
 ### 2.3.1 General Behavior
+
+> _This paragraph contains rules about how to work with complex code patterns, which affects code execution flows and behavior._
 
 2.3.1.1 Methods _must not_ affect on variables from an outer scope (except local functions)
 ```csharp
