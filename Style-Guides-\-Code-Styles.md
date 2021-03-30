@@ -270,6 +270,14 @@ public static int GetValue()
 :x: `SomeOption`, `SomeSetting`\
 :white_check_mark: `SomeOptions`, `SomeSettings`
 
+2.2.18 Write comments from capital letter, with whitespace between slashes and a comment body:\
+`// Comment body`
+
+2.2.19 For todos use:\
+`// TODO: Comment body, {ticket url}`
+
+Use _ticket urls_ for every todo item, you plan to make outside a current PR.
+
 
 <a name="behavior"/>
 
