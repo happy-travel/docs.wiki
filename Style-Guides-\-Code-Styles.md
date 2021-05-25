@@ -301,6 +301,8 @@ void SomeFunc()
 
 2.3.1.2 _Always_ leave a comment, when swallow an exception
 
+2.3.1.3 Extension methods _must_ throw errors when input parameters are `null`
+
 
 <a name="c-sharp-functional-extensions"/>
 
