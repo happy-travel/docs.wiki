@@ -15,6 +15,7 @@
 * Workflows
   - [Accommodation Search Flow](https://github.com/happy-travel/docs/wiki/Workflows-%5C-Accommodation-Search-Flow)
   - Booking
+    + [Accommodation Booking Settings](https://github.com/happy-travel/docs/wiki/Workflows-%5C-Accommodation-Booking-Settings)
     + [Booking Documents](https://github.com/happy-travel/edo/wiki/Booking-%5C-Booking-Documents)
     + [Booking Flow](https://github.com/happy-travel/edo/wiki/Booking-%5C-Booking-Flow)
     + [Booking Payment and Confirmation Process](https://github.com/happy-travel/edo/wiki/Booking-%5C-Booking-Payment-and-Confirmation-Process)
