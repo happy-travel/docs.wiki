@@ -2,7 +2,7 @@
 
 * Match accommodations from different suppliers
 * Have unique(ideally) accommodations with according htId - s.
-* Find similar accommodatations and store, for the future data analysis and manual merging.
+* Find similar accommodatations and store, for the future data analysis and manual match.
 
 *Accommodations mapping must be run periodically - always to have in mapper changed data in supplier side.*
 
