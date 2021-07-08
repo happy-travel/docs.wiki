@@ -43,3 +43,7 @@
   - [Predictions](https://github.com/happy-travel/osaka/wiki/Predictions)
  * [Mapper](https://github.com/happy-travel/docs/wiki/Mapper-%5C-Accommodations-mapping)
     - [Data Preloading](https://github.com/happy-travel/docs/wiki/Mapper-%5C-Preloading)
+    - [Locations Mapping](https://github.com/happy-travel/docs/wiki/Mapper-%5C-Locations-mapping)
+    - [Accommodations Mapping] (https://github.com/happy-travel/docs/wiki/Mapper-%5C-Accommodations-mapping)
+    - [Accommodations Data Merge] (https://github.com/happy-travel/docs/wiki/Mapper-%5C-Accommodations-Data-Merge)
+    - [Accommodaions Data Calculation] (https://github.com/happy-travel/docs/wiki/Mapper-%5C-Accommodations-Data-Calculation)
