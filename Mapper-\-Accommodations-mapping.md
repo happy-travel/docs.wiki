@@ -1,6 +1,6 @@
 ### The purpose of this step is:
 
-* Merge accommodations from different suppliers
+* Match accommodations from different suppliers
 * Have unique(ideally) accommodations with according htId - s.
 * Find similar accommodatations and store, for the future data analysis and manual merging.
 
