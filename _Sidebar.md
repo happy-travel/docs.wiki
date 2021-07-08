@@ -47,3 +47,6 @@
     - [Accommodations Mapping](https://github.com/happy-travel/docs/wiki/Mapper-%5C-Accommodations-mapping)
     - [Accommodations Data Merge](https://github.com/happy-travel/docs/wiki/Mapper-%5C-Accommodations-Data-Merge)
     - [Accommodaions Data Calculation](https://github.com/happy-travel/docs/wiki/Mapper-%5C-Accommodations-Data-Calculation)
+    - [Accommodations Deactivation](https://github.com/happy-travel/docs/wiki/Mapper-%5C-Accommodations-Deactivation)
+    - [Accommodations Comparision Score Calculation Algorithm](https://github.com/happy-travel/docs/wiki/Mapper-%5C-Accommodations-Comparision-Score-Calculation-Algorithm)
+    - [Ht Accommodations mappings](https://github.com/happy-travel/docs/wiki/Mapper-%5C-Ht-Accommodations-mappings)
