@@ -18,7 +18,7 @@
 * For each raw accommodation we find nearest ht accommodations (in the same country and with nearest coordinates)
 * Calculate [Comparision Score](https://github.com/happy-travel/docs/wiki/Mapper-%5C-Accommodations-Comparision-Score-Calculation-Algorithm) between selected raw accommodation each nearest accommodation
 * Find accommodation with largest score
-* If score corresponds `Match` score range, add supplier accommodation Code to ht accommodation - this means merge accommodations
+* If score corresponds `Match` score range, add supplier accommodation Code to ht accommodation - this means match accommodations
 * If score corresponds `Uncertain Match` score range, add this information to `UncertainMatches` and add new accommodation, or check if exists this accommodation - ignore.
 * If score corresponds `Not Match` score add new accommodation, or check if exists this accommodation - ignore.
 
