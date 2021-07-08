@@ -41,5 +41,5 @@
     + [Payments](https://github.com/happy-travel/edo/wiki/Payments-%5C-Payments)
     + [Transfer Payments](https://github.com/happy-travel/edo/wiki/Payments-%5C-Transfer-Payments)
   - [Predictions](https://github.com/happy-travel/osaka/wiki/Predictions)
- *[Mapper](https://github.com/happy-travel/docs/wiki/Mapper-%5C-Accommodations-mapping)
+ * [Mapper](https://github.com/happy-travel/docs/wiki/Mapper-%5C-Accommodations-mapping)
     - [Data Preloading](https://github.com/happy-travel/docs/wiki/Mapper-%5C-Preloading)
