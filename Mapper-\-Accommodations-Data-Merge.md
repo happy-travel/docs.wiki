@@ -6,4 +6,6 @@
 *Accommodations merge must be run periodically - always to have actual data.*
 
 ### Merge means:
-If ht accommodation depends on some suppliers accommodations, ht static data must be formed by priorities of data calculation, which sets admin. Also in data forming must be considered manually set data. Note that priorities can be default or specific for each accommodation.
+In static data, description and additional information are provided for each accommodation. Which supplier's data will be shown for an accommodation is defined by priority. This priority may be set manually for each accommodation, default priorities are applied otherwise.
+
+It is also possible to store manually added data for an accommodation, provided by Happy Travel's administrators. This data has it's own priority, just like provider's data, though, has highest priority by default.
