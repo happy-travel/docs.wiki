@@ -10,5 +10,8 @@ Differences may occur if something have changed since last time the data was cac
 ### What this flag does
 The flag uses by front end. If `isFinal` is false, then a button shows, which retrieves a final exact deadline.
 
+### How it looks on front end
+- This is how it looks when `isFinal` is false  
 ![](https://ht-docs.s3.eu-west-1.amazonaws.com/BookingEditing%5CIsFinalDeadlineProperty%5CDeadline_isFinal_false.jpg)
+- This is how it looks when `isFinal` is true  
 ![](https://ht-docs.s3.eu-west-1.amazonaws.com/BookingEditing%5CIsFinalDeadlineProperty%5CDeadline_isFinal_true.jpg)
