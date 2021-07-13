@@ -21,7 +21,10 @@
     + [Booking Payment and Confirmation Process](https://github.com/happy-travel/edo/wiki/Booking-%5C-Booking-Payment-and-Confirmation-Process)
     + [Booking Statuses Diagram](https://github.com/happy-travel/edo/wiki/Booking-%5C-Booking-Statuses-Diagram)
     + [Deadline and Cancellation Policies](https://github.com/happy-travel/edo/wiki/Booking-%5C-Deadline-and-Cancellation-Policies)
+    + [IsFinalDeadline property](https://github.com/happy-travel/docs/wiki/Booking-%5C-IsFinalDeadline-property)
     + [Receipts and Invoices](https://github.com/happy-travel/edo/wiki/Booking-%5C-Receipts-and-Invoices)
+    + [Manual Additional Remarks](https://github.com/happy-travel/docs/wiki/Booking-%5C-Manual-Additional-Remarks)
+    + [Direct contract (illusions)](https://github.com/happy-travel/docs/wiki/Booking-%5C-Direct-contract-(illusions))
   - Counterparties
     + [Agent Permissions](https://github.com/happy-travel/edo/wiki/Counterparties-%5C-Agent-Permissions)
     + [Agents, Agencies, and Counterparties](https://github.com/happy-travel/edo/wiki/Counterparties-%5C-Agents,-Agencies,-and-Counterparties)
