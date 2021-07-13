@@ -1,6 +1,7 @@
 ### What is a direct contract
-Generally, we book for our clients through a supplier, which means that they add their markup to the overall cost.
-With Illusions supplier however, we have an additional agreement, which allows us to make a deal directly with a hotel, without the supplier's additional markup. This only works for a limited number of rooms inside a limited number of accommodations.
+Generally, we book for our clients through a supplier, which means that they add their markup to the overall cost.  
+With Illusions supplier however, we have an additional agreement, which allows us to make a deal directly with a hotel, without the supplier's additional markup.  
+This only works for a limited number of rooms inside a limited number of accommodations.
 
 **Direct contract** means that we have a given room listed in the agreement, so that it is booked without Illusion's markup.
 
