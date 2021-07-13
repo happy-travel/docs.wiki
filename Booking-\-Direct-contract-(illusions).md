@@ -6,8 +6,8 @@ This only works for a limited number of rooms inside a limited number of accommo
 **Direct contract** means that we have a given room listed in the agreement, so that it is booked without Illusion's markup.
 
 ### Details
-We have all the rooms listed in a separate table - `DirectConnectivityContractTokens`. Each token specifies AccommodationCode and ContractTokenId.
-AccommodationCode tells which hotel
+We have all the rooms listed in a separate table - `DirectConnectivityContractTokens`. Each token specifies AccommodationCode and ContractTokenId.  
+AccommodationCode tells which hotel.  
 ContractTokenId tells which room.
 
 It is possible that the accommodation is listed as a direct contract, but the room is not, then direct contract does not apply.
