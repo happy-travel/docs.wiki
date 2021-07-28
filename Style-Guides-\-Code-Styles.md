@@ -133,10 +133,10 @@ Follow [Framework Design Guidelines](https://docs.microsoft.com/en-us/dotnet/sta
 
 2.1.3 Scope modifiers _must_ be specified
 ```csharp
-// bad
+// Bad
 bool Method() {}
 
-// good
+// Good
 private Method() {}
 ```
 
@@ -220,7 +220,7 @@ public class Class
 
 2.2.7 Use one method per line for fluent-style code
 ```csharp
-// bad
+// Bad
 _context.Entities.Where(_ => true)
     .Select(e => e).ToList();
   
@@ -229,7 +229,7 @@ _context.Entities.Where(_ => true)
     .Select(e => e)
     .ToList();
 
-// good
+// Good
 _context.Entities   
     .Where(_ => true)
     .Select(e => e)
@@ -278,6 +278,32 @@ public static int GetValue()
 
 Use _ticket urls_ for every todo item, you plan to make outside a current PR.
 
+2.2.20 Prefer explicit method names instead of flags in public parameters:\
+:x: `ModifyFeature(state: false)`\
+:white_check_mark: `DisableFeature()`
+
+2.2.21 Use 4 spaces to indent vertically:\
+```csharp
+// Bad
+return condition == true
+       ? result1
+       : result2
+```
+
+```csharp
+// Bad
+return condition == true
+                 ? result1
+                 : result2
+```
+
+```csharp
+// Good
+return condition == true
+    ? result1
+    : result2
+```
+
 
 <a name="behavior"/>
 
@@ -290,7 +316,7 @@ Use _ticket urls_ for every todo item, you plan to make outside a current PR.
 
 2.3.1.1 Methods _must not_ affect on variables from an outer scope (except local functions)
 ```csharp
-// bad
+// Bad
 bool value;
 
 void SomeFunc() 
@@ -310,7 +336,7 @@ void SomeFunc()
 
 2.3.2.1 Return a result instead of `Result.Success(result)` where possible
 ```csharp
-// bad
+// Bad
 Result<MoneyAmount> GetServicePrice(string referenceCode)
 {
     var booking = GetBookings());
@@ -320,7 +346,7 @@ Result<MoneyAmount> GetServicePrice(string referenceCode)
     return Result.Success(new MoneyAmount(booking.TotalPrice, booking.Currency));
 }
 
-// good
+// Good
 Result<MoneyAmount> GetServicePrice(string referenceCode)
 {
     var booking = GetBookings());
@@ -340,20 +366,20 @@ Result<MoneyAmount> GetServicePrice(string referenceCode)
 
 2.4.2 Do not use braces over one line statements if code block contains one short line
 ```csharp
-// bad
+// Bad
 if (condition is true)
 {
     DoAction();
 }
 
-// good
+// Good
 if (condition is true)
     DoAction();
 ```
 
 2.4.3 Use braces for all, either for zero branches of a statement
 ```csharp
-// bad
+// Bad
 if (condition is true)
     DoAction();
 else
@@ -361,7 +387,7 @@ else
     DoAnother();
 }
 
-// good
+// Good
 if (condition is true)
     DoAction();
 else
@@ -372,10 +398,10 @@ else
 
 2.4.5 Split conditions by _three_ lines when use ternary operator
 ```csharp
-// bad
+// Bad
 return x != y ? Result.Failure("Variable missmatch") : Result.Success();
 
-// good
+// Good
 return x != y
     ? Result.Failure("Variable missmatch")
     : Result.Success();
