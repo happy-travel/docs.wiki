@@ -53,3 +53,4 @@
     - [Accommodations Deactivation](https://github.com/happy-travel/docs/wiki/Mapper-%5C-Accommodations-Deactivation)
     - [Accommodations Comparision Score Calculation Algorithm](https://github.com/happy-travel/docs/wiki/Mapper-%5C-Accommodations-Comparision-Score-Calculation-Algorithm)
     - [Ht Accommodations mappings](https://github.com/happy-travel/docs/wiki/Mapper-%5C-Ht-Accommodations-mappings)
+* Suppliers service
