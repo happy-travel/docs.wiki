@@ -3,7 +3,7 @@ The supplier service uses edo, mapper and other services to get an up-to-date li
 The basic functionality included in the draft can be extended by adding vendor-specific settings to the service.
 
 Endpoints:
-1) GET / suppliers. Lists all suppliers in the format:
+1) GET /suppliers Lists all suppliers in the format:
 [
 {
 "supplier": "Columbus",
@@ -17,12 +17,12 @@ Endpoints:
 }
 ]
 
-2) POST / suppliers Adds a new supplier
+2) POST /suppliers Adds a new supplier.
 
-3) PUT / suppliers / {supplierName} Changes the name and / or Url of the supplier
+3) PUT /suppliers/{supplierName} Changes the name and / or Url of the supplier
 
-4) DELETE / suppliers / {supplierName} Deletes the given supplier
+4) DELETE /suppliers/{supplierName} Deletes the given supplier
 
-5) PUT / suppliers / {supplierName} / enable Enables the specified supplier
+5) PUT /suppliers/{supplierName}/enable Enables the specified supplier
 
-6) PUT / suppliers / {supplierName} / disable Disables the specified supplier
+6) PUT /suppliers/{supplierName}/disable Disables the specified supplier
