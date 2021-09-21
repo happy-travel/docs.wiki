@@ -2,6 +2,8 @@ The supplier service uses edo, mapper and other services to get an up-to-date li
 
 The basic functionality included in the draft can be extended by adding vendor-specific settings to the service.
 
+The enable-disable and get suppliers for a specific counterparty, agency, agent in edo will use this service to get information about which suppliers are globally disabled.
+
 Endpoints:
 1) GET /suppliers Lists all suppliers in the format:
 [
