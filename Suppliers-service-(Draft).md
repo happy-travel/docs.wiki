@@ -26,3 +26,5 @@ Endpoints:
 5) PUT /suppliers/{supplierName}/enable Enables the specified supplier
 
 6) PUT /suppliers/{supplierName}/disable Disables the specified supplier
+
+7) GET /suppliers/{supplierNme} Returns supplier details (contact details of the supplier's technical support, a link to the site with the supplier's API documentation). Available from the admin panel for supplier information
