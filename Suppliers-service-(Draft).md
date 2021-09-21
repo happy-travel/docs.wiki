@@ -4,6 +4,8 @@ The basic functionality included in the draft can be extended by adding vendor-s
 
 The enable-disable and get suppliers for a specific counterparty, agency, agent in edo will use this service to get information about which suppliers are globally disabled.
 
+Supplier management endpoints will be used in the administrative panel.
+
 Endpoints:
 1) GET /suppliers Lists all suppliers in the format:
 [
