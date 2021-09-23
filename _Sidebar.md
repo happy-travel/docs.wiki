@@ -29,6 +29,7 @@
     + [Booking reference codes](https://github.com/happy-travel/edo/wiki/Booking-codes)
   - Counterparties
     + [Agent Permissions](https://github.com/happy-travel/edo/wiki/Counterparties-%5C-Agent-Permissions)
+    + [Agent roles](https://github.com/happy-travel/edo/wiki/Agent-roles)
     + [Agents, Agencies, and Counterparties](https://github.com/happy-travel/edo/wiki/Counterparties-%5C-Agents,-Agencies,-and-Counterparties)
     + [Counterparty States](https://github.com/happy-travel/edo/wiki/Counterparties-%5C-Counterparty-States)
     + [Markup Policies](https://github.com/happy-travel/edo/wiki/Counterparties-%5C-Markup-Policies)
