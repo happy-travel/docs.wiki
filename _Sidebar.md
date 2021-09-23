@@ -25,6 +25,7 @@
     + [Receipts and Invoices](https://github.com/happy-travel/edo/wiki/Booking-%5C-Receipts-and-Invoices)
     + [Manual Additional Remarks](https://github.com/happy-travel/docs/wiki/Booking-%5C-Manual-Additional-Remarks)
     + [Direct contract (illusions)](https://github.com/happy-travel/docs/wiki/Booking-%5C-Direct-contract-(illusions))
+    + [Booking reference codes](https://github.com/happy-travel/edo/wiki/Booking-codes)
   - Counterparties
     + [Agent Permissions](https://github.com/happy-travel/edo/wiki/Counterparties-%5C-Agent-Permissions)
     + [Agents, Agencies, and Counterparties](https://github.com/happy-travel/edo/wiki/Counterparties-%5C-Agents,-Agencies,-and-Counterparties)
