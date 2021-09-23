@@ -8,6 +8,7 @@
   - [Create a GitHub Token for NPM Packages](https://github.com/happy-travel/docs/wiki/How-To-%5C-Create-a-GitHub-Token-for-NPM-Packages)
   - [Create a GitHub Token for Nuget Packages](https://github.com/happy-travel/docs/wiki/How-To-%5C-Create-a-GitHub-Token-for-Nuget-Packages)
   - [Create Secrets in Vault](https://github.com/happy-travel/docs/wiki/How-To-%5C-Create-Secrets-in-Vault)
+  - [Accommodation search logs](https://github.com/happy-travel/edo/wiki/Accommodation-search-logs)
 * Property Management System
   - [Booking Flow](https://github.com/happy-travel/hiroshima/wiki/Booking-Flow)
   - [Contract Flow](https://github.com/happy-travel/hiroshima/wiki/Contract-Flow)
