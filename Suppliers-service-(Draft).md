@@ -8,18 +8,7 @@ Supplier management endpoints will be used in the administrative panel.
 
 Endpoints:
 1) GET /suppliers Lists all suppliers in the format:
-[
-{
-"supplier": "Columbus",
-"isEnabled": true,
-"connectorUrl": "https://wq-dev.happytravel.com"
-},
-{
-"supplier": "Etg",
-"isEnabled": true,
-"connectorUrl": "https://etg-dev.happytravel.com"
-}
-]
+GET /suppliers Lists all suppliers in the format: [ { "id": 6, "name": "Columbus", "isEnabled": true, "connectorUrl": "https://wq-dev.happytravel.com" }, { "id": 1, "name": "Etg", "isEnabled": true, "connectorUrl": "https://etg-dev.happytravel.com" } ]
 
 2) POST /suppliers Adds a new supplier.
 
