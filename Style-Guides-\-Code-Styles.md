@@ -199,6 +199,15 @@ public class Class
 
 2.1.7 All classes except nested ones _should_ be placed at a separate files
 
+2.1.8 You should prefer grammatically correct naming, like `ActionController` instead of `ActionsController` where possible
+
+2.1.9 Use plural for collections: `transactions` is better than `transactionList`
+
+2.1.10 Prefer standard verbs for standard actions\
+:x: `add`, `remove`, and `update`\
+:white_check_mark: `create`, `delete`, and `edit`\
+You may use non-standard variations if fits a context. I.e.: `delete` for physical deletion. 
+
 
 <a name="general"/>
 
