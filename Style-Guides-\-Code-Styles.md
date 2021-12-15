@@ -204,8 +204,8 @@ public class Class
 2.1.9 Use plural for collections: `transactions` is better than `transactionList`
 
 2.1.10 Prefer standard verbs for standard actions\
-:x: `add`, `remove`, and `update`\
-:white_check_mark: `create`, `delete`, and `edit`\
+:white_check_mark: `add`, `remove`, and `update`\
+:x: `create`, `delete`, and `edit`\
 You may use non-standard variations if fits a context. I.e.: `delete` for physical deletion. 
 
 
