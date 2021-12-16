@@ -416,6 +416,13 @@ return x != y
     : Result.Success();
 ```
 
+2.4.6 DO NOT inline ternary operators when combine with other expressions
+```csharp
+❌ $"{(resortFeeTax.included ? "included" : "not included")}. {resortFeeTax.comment}"
+```
+
+2.4.7 DO NOT chain ternary operators one after another
+
 
 <a name="enums"/>
 
@@ -433,5 +440,5 @@ public enum Ratings
 ```
 
 2.5.2 Pluralize Enum names:\
-:x: `public enum Rating { ... }`\
-:white_check_mark: `public enum Ratings { ... }`
+❌ `public enum Rating { ... }`\
+✔️ `public enum Ratings { ... }`
