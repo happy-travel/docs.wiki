@@ -3,6 +3,7 @@
 * Style Guides
   - [Code Styles](https://github.com/happy-travel/docs/wiki/Code-Style-2022)
   - [API Design Guidelines](https://github.com/happy-travel/docs/wiki/API-Design-Guidelines)
+  - [Git Guidelines](https://github.com/happy-travel/docs/wiki/Git-Guidelines)
   - [Request Structure in Insomnia](https://github.com/happy-travel/docs/wiki/Style-Guides-%5C-Request-Structure-in-Insomnia)
   - [Unit Test Guidelines](https://github.com/happy-travel/docs/wiki/Style-Guides-%5C-Unit-Test-Guidelines)
 * How To
