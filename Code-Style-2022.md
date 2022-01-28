@@ -17,10 +17,32 @@ For .Net projects follow [Framework Design Guidelines](https://docs.microsoft.co
 ✔️ ActionController
 ```
 
-* You _must_ prefer plural for collections:
+* Prefer nouns for class, property, field, and variable names.\
+Boolean values are exceptions, use interrogative forms for them:
+```csharp
+
+
+❌ var active = false;
+✔️ var isActive = false;
 ```
+
+* Prefer verbs in an infinitive for method names:
+```csharp
+❌ var active = HasActiveState();
+✔️ var isActive = GetState();
+```
+
+* You _must_ prefer plural for collections:
+```csharp
 ❌ var transactionList = new List<Transaction>();
 ✔️ var transactions = new List<Transaction>();
+```
+
+* You _must_ use quantifiers for countable variables:
+```csharp
+✔️ var bytes = byte[];
+✔️ var byteCount = 0;
+❌ var bytes = 0;
 ```
 
 * You _must_ use plural for settings containers:\
