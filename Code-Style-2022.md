@@ -18,7 +18,7 @@ For .Net projects follow [Framework Design Guidelines](https://docs.microsoft.co
 ```
 
 * Prefer nouns for class, property, field, and variable names.\
-Boolean values are exceptions, use interrogative forms for them:
+Boolean values are exceptions, use affirmative or interrogative forms (if the assume yes as an answer) for them:
 ```csharp
 
 
@@ -371,6 +371,15 @@ void SomeFunc()
 * You _must_ use nullable refs where possible.
 
 * _Prefer_ lists over arrays.
+
+* DO NOT cast types implicitly if there are other options to do achieve the same result:
+```csharp
+❌ public static implicit operator CachedClass(Class cls)
+       => new(...);
+
+   public static implicit operator Class(CachedClass cls)
+       => new(...);
+```
 
 
 #### Exceptions
