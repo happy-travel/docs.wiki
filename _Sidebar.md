@@ -60,3 +60,4 @@
     - [Accommodations Comparision Score Calculation Algorithm](https://github.com/happy-travel/docs/wiki/Mapper-%5C-Accommodations-Comparision-Score-Calculation-Algorithm)
     - [Ht Accommodations mappings](https://github.com/happy-travel/docs/wiki/Mapper-%5C-Ht-Accommodations-mappings)
 * [Suppliers service](https://github.com/happy-travel/docs/wiki/Suppliers-service)
+* [Markup materialization](https://github.com/happy-travel/docs/wiki/Markup-materialization)
