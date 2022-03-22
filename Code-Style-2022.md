@@ -246,6 +246,11 @@ else
 ### File Structure
 
 
+#### Structs
+
+❗ _Do not_ inline public structs inside public structs, because that causes Swagger exceptions.
+
+
 #### Classes
 
 
