@@ -12,6 +12,10 @@
   - [Create a GitHub Token for Nuget Packages](https://github.com/happy-travel/docs/wiki/How-To-%5C-Create-a-GitHub-Token-for-Nuget-Packages)
   - [Create Secrets in Vault](https://github.com/happy-travel/docs/wiki/How-To-%5C-Create-Secrets-in-Vault)
   - [Accommodation search logs](https://github.com/happy-travel/edo/wiki/Accommodation-search-logs)
+* [Production environment modification](https://github.com/happy-travel/docs/wiki/Production-environment-modification-%5C-General-info)
+  - [Planned release](https://github.com/happy-travel/docs/wiki/Production-environment-modification-%5C-Planned-release)
+  - [Unscheduled changes in DB Vault Consul data](https://github.com/happy-travel/docs/wiki/Production-environment-modification-%5C-Unscheduled-changes-in-DB-Vault-Consul-data)
+  - [Emergency hotfix release](https://github.com/happy-travel/docs/wiki/Production-environment-modification-%5C-Emergency-hotfix-release)
 * Property Management System
   - [Booking Flow](https://github.com/happy-travel/hiroshima/wiki/Booking-Flow)
   - [Contract Flow](https://github.com/happy-travel/hiroshima/wiki/Contract-Flow)
