@@ -24,6 +24,5 @@ The task description should consist of:
 4. **ER** - expected result
 5. **Environment** - PROD or DEV, browser or additional information 
 6. **Assigned to** - between frontend and backend teams or team lead
-
 7. _Attachments_ (screenshots, videos, logs, mockups)
 8. _Priority_ as tag 
