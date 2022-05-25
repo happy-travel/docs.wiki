@@ -43,7 +43,7 @@
     + [Markups](https://github.com/happy-travel/edo/wiki/Counterparties-%5C-Markups)
     + [Money Management](https://github.com/happy-travel/edo/wiki/Counterparties-%5C-Money-Management)
   - Company
-    + [Bank accounts](https://github.com/happy-travel/docs/wiki/Workflows-%5C-Company-%5C-Bank-accounts)
+    + [Bank accounts](https://github.com/happy-travel/docs/wiki/Company-%5C-Bank-accounts)
   - [Glossary](https://github.com/happy-travel/edo/wiki/Glossary)
   - [Inter Service Protocol Topology](https://github.com/happy-travel/docs/wiki/Workflows-%5C-Inter-Service-Protocol-Topology)
   - [Location Types and How to Handle Them](https://github.com/happy-travel/osaka/wiki/Location-Types-and-How-to-Handle-Them)
