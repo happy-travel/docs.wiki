@@ -68,3 +68,4 @@
 * [Suppliers service](https://github.com/happy-travel/docs/wiki/Suppliers-service)
 * [Markup materialization](https://github.com/happy-travel/docs/wiki/Markup-materialization)
 * [Materialization of booking settings](https://github.com/happy-travel/docs/wiki/Materialization-of-booking-settings)
+* [Materialization of suppliers' settings](https://github.com/happy-travel/docs/wiki/Materialized-suppliers'-settings)
