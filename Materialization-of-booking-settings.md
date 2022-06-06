@@ -10,11 +10,13 @@ int CustomDeadlineShift
 
 **Default settings**
 
+```
 IsSupplierVisible: false
 IsDirectContractVisible: false
 AprMode: (0) Hide
 PassedDeadlineOffersMode: (0) Hide
 CustomDeadlineShift: 0
+```
 
 **Materialization of Agency Settings**
 
