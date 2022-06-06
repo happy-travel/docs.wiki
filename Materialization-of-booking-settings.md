@@ -8,6 +8,14 @@ PassedDeadlineOffersMode PassedDeadlineOffersMode
 int CustomDeadlineShift
 ```
 
+**Default settings**
+
+IsSupplierVisible: false
+IsDirectContractVisible: false
+AprMode: (0) Hide
+PassedDeadlineOffersMode: (0) Hide
+CustomDeadlineShift: 0
+
 **Materialization of Agency Settings**
 
 If an agency has no settings and the root agency has no settings then the following defaults are used
