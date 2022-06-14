@@ -1,6 +1,6 @@
 ## What does it mean?
 
-_Materialized_ suppliers' settings are the result of crossing (intersection) all previous levels of suppliers from the top (sunpu) to the bottom (agent).
+_Materialized_ suppliers settings are the result of crossing (intersection) all previous levels of suppliers from the top (sunpu) to the bottom (agent).
 
 ### What kind levels do we have?
 
