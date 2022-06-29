@@ -53,3 +53,17 @@ First, we take materialized settings of the agency and use them, if the agent ha
 If the agent has settings, then we additionally validate each setting according to the rules above.
 
 Additionally, we can set SearchFilters which will be applied automatically to all search queries for this agent.
+
+They are stored in EdoContracts.Enums.SearchFilters. They can have the following values and can be combined with each other.
+
+```
+AvailableOnly
+AvailableWeighted
+BestPrice
+BestContract
+BestRoomPlans
+ExcludeNonRefundable
+ExcludeDynamic
+BestArrangement
+DirectContractsOnly
+```
