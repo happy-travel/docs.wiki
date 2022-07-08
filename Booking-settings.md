@@ -38,10 +38,11 @@ It can be set into one of four options:
 **PassedDeadlineOffersMode**
 
 We have two deadlines in the system. The deadline of a supplier and the deadline in our system.
-The deadline in the system always comes before the deadline in a supplier. 
+
+The deadline in the system comes before or at the same time as the deadline in a supplier.
 
 It was introduced as a buffer to correct mistakes made during booking and to give more time to process
-payment (e.g. wire transfer)
+payment (e.g. wire transfer, cash)
 
 The value of the deadline in the system depends on the type of the contract of the agency. 
 
