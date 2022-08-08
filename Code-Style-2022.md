@@ -112,13 +112,11 @@ You can tailor comments for specific audience members. Frequently, they’re tar
 
 ```
 ❌ This is a bad TODO comment:
-
 % TODO: make it work.
 ```
 
 ```
 ✔️ This is a good TODO comment:
-
 % TODO: (@Fedya) implement 2-step predictor-corrector integrator for
 % stability. Shocks develop when using Adams-Bashforth integration.
 ```
