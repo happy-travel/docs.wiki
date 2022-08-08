@@ -99,6 +99,25 @@ You _may_ use non-standard variations if it fits a context. I.e.: `delete` for p
 
 #### Comments
 
+* Use comments only to add context or explain choices that cannot be expressed through thoughtful naming, structure or the context of operations.
+
+* Comments are always complete sentences. Use them, but don’t abuse them—remember to make comments meaningful. For example, a comment like this doesn’t add much:
+
+% Add two numbers (x and y) together.
+function z = adder(x,y)
+z = x+y;
+end
+You can tailor comments for specific audience members. Frequently, they’re targeted at other developers to keep track of tasks and decisions. Be specific—describe the problem, what needs to be done,
+ and who is responsible for addressing it, e.g.:
+
+This is a bad TODO comment:
+
+% TODO: make it work.
+
+This is a good TODO comment:
+
+% TODO: (@Fedya) implement 2-step predictor-corrector integrator for
+% stability. Shocks develop when using Adams-Bashforth integration.
 
 * Write comments from capital letter, with whitespace between slashes and a comment body:\
 `// Comment body`
