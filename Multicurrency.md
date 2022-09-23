@@ -4,7 +4,7 @@ Multicurrency covers every search stages, booking, reports. Multicurrency works 
 ### Available currencies
 Available currencies is an agency's list of currencies to which origin supplier's currency can be converted. There are two ways how to (only) admin can set currencies to an agency:
 1. During full access verification. Parameter "availableCurrencies" passes with contract kind and depends on his value.
-2. During updating agency's system settings. Parameter "availableCurrencies" depends on agency's contract kind value.
+2. During updating settings of contractKind. Parameter "availableCurrenciesWithCreditLimits" depends on agency's contract kind value.
 
 In both cases available currencies required for agencies with contract kind equals to OfflineOrCreditCardPayments or VirtualAccountOrCreditCardPayments. Also important to mention that each available currency creates virtual account with the same currency for agencies with contract kind equals VirtualAccountOrCreditCardPayments even if contract kind was changed.
 
