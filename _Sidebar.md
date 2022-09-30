@@ -70,3 +70,4 @@
 * [Booking settings](https://github.com/happy-travel/docs/wiki/booking-settings)
 * [Materialization of suppliers' settings](https://github.com/happy-travel/docs/wiki/Materialized-suppliers'-settings)
 * [Applying credit card commission](https://github.com/happy-travel/docs/wiki/Booking-%5C-Credit-Card-Payment-Flow-Price-Circumstances)
+* [Multicurrency flow](https://github.com/happy-travel/docs/wiki/Multicurrency#initial-settings)
