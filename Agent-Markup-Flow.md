@@ -19,4 +19,4 @@ For this specific markup, you need to use a special admin role and permission -
 Only an admin with this kind of role can create, modify, remove and retrieve Agent markups.
 Only Happy Travel Agency can be involved in this kind of markup.
 
-[Other validations](https://github.com/happy-travel/edo/wiki/Agencies-%5C-Markup-Policies/_edit#validations) could be seen from original page.
+[Other validations](https://github.com/happy-travel/edo/wiki/Agencies-%5C-Markup-Policies) could be seen from original page.
