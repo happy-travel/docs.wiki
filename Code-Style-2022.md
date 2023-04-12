@@ -97,6 +97,21 @@ You _may_ use non-standard variations if it fits a context. I.e.: `delete` for p
 ```
 
 
+### Arguments
+
+* You _should_ use **IReadOnlyCollection** as an argument in methods, and _refactor methods when changing_:\
+❌ `AddToRole(string[] roleNames, string userEmail)`\
+✔️ `AddToRole(IReadOnlyCollection<string> roleNames, string userEmail)
+
+* You should get rid of **ICollection**, and where it is not possible - cast it following way:
+ `var readOnlyCollection = collection as IReadOnlyCollection<T> ?? collection.ToArray();`
+
+
+### Types 
+
+* You _should_ use **Record** instead of **struct**, and use `required properties` when needed.
+
+
 #### Comments
 
 * Use comments only to add context or explain choices that cannot be expressed through thoughtful naming, structure or the context of operations.
