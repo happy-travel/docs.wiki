@@ -2,7 +2,7 @@
 
 The booking flow should be developed according to the scheme below:
 
-![booking creation schematic](https://github.com/user-attachments/assets/096ff18c-bf1d-44ed-97c0-d1da9a4114f9)
+![booking creation schematic](https://github.com/user-attachments/assets/6aa3ff80-976e-43d2-bbc5-8c715c6cea4e)
 
 
 ### Booking Cancellation Flow
